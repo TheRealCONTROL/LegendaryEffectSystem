@@ -1,0 +1,3 @@
+// Add Anywhere
+
+#define ENABLE_LEGENDARY_SLOT_EFFECT
